@@ -1,40 +1,51 @@
 # Привет, я Роман 👋
 
-**Автоматизирую задачи с помощью ИИ.<br>Раньше — тестировщик, автотестировщик, разработчик. Сейчас расту в руководителя проекта.**
+**Тестирую и автоматизирую задачи с помощью ИИ.**
 &nbsp;
+
+## 🔧 Бэкграунд
+
+- **QA Engineer**
+
+  Ручное и исследовательское тестирование, аналитика качества
+
+- **Automation QA**
+
+  Selenium, API-тесты, CI/CD пайплайны, Postman, Python
+
+- **Developer**
+
+  Автоматизация на Python, скрипты, внутренние инструменты
+
+- **AI Automator**
+
+  LLM, агентные сценарии, RAG-системы, MCP
+&nbsp;
+
+## 🛠️ Стек
+
+- **AI / LLM**
+
+  Ollama, LangChain, FAISS, SentenceTransformers, MCP
+
+- **Backend**
+
+  Python, FastAPI, aiogram, SQLite, pydantic
+
+- **QA / Автоматизация**
+
+  Selenium, pytest, Postman, Git, CI/CD
+
+- **Векторные базы**
+
+  LanceDB, semantic search, embeddings
+&nbsp;
+
 ## 🚀 Что делаю сейчас
 
 - **Автоматизация с ИИ**
 
   Решаю задачи: от создания сайтов под конкретные нужды до разработки AI-чатботов с памятью и пониманием контекста
-
-- **Project Management**
-
-  Организую работу команд, планирую сроки и обеспечиваю качество продукта
-&nbsp;
-
-## 🌐 Личный блог roman-kirillov.ru
-
-**Сайт, сделанный с нуля: без фреймворков, сборщиков и серверной CMS**
-
-- **Самописная статика**
-
-  Обычные HTML/CSS/JS-файлы — открываются двойным кликом; лента постов собирается из хранилища `posts.js` собственной мини-разметкой (жирный/курсив, маркер, картинки, рамки)
-
-- **Редактор блога**
-
-  `admin.html` — посты правятся в браузере и публикуются на хостинг одной кнопкой через API — CMS для себя
-
-- **Динамика на FastAPI**
-
-  Комментарии с ветками и лайками, вход по VK, заявки, отзывы с модерацией, подписка и рассылка — всё на FastAPI + SQLite
-
-- **SEO-машинка**
-
-  Метатеги и Open Graph, JSON-LD, sitemap.xml генерируется сервером при публикации, пинг IndexNow для Яндекса
-
-**Стек:** HTML, CSS, JavaScript, FastAPI, SQLite → [blog](https://github.com/Romshtin/blog)
-&nbsp;
 
 ## 💬 Проект: AI-чат-бот «ВкусГрад»
 
@@ -103,44 +114,6 @@
   Только публичные данные, без спама, без автоматизации авторизации, без хранения секретов в репе
 
 **Стек:** Telethon, python-socks, requests, PKCE VK ID SDK, PowerShell 5.1 → [find_ppl](https://github.com/Romshtin/find_ppl)
-&nbsp;
-
-## 🔧 Бэкграунд
-
-- **QA Engineer**
-
-  Ручное и исследовательское тестирование, аналитика качества
-
-- **Automation QA**
-
-  Selenium, API-тесты, CI/CD пайплайны, Postman, Python
-
-- **Developer**
-
-  Автоматизация на Python, скрипты, внутренние инструменты
-
-- **AI Automator**
-
-  LLM, агентные сценарии, RAG-системы, MCP
-&nbsp;
-
-## 🛠️ Стек
-
-- **AI / LLM**
-
-  Ollama, LangChain, FAISS, SentenceTransformers, MCP
-
-- **Backend**
-
-  Python, FastAPI, aiogram, SQLite, pydantic
-
-- **QA / Автоматизация**
-
-  Selenium, pytest, Postman, Git, CI/CD
-
-- **Векторные базы**
-
-  LanceDB, semantic search, embeddings
 &nbsp;
 
 ## 📫 Контакты
